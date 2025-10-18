@@ -1,0 +1,17 @@
+# Binary/Executable files
+*.exe
+*.bin
+
+# Go test and cache files
+# Compiled Go programs are often put in $GOPATH/bin
+
+# Go module cache
+/pkg/
+
+# OS generated files
+.DS_Store
+
+# Your compiled Go executable (e.g., 'main' or 'combo-corner')
+# Since you run 'go run main.go', the executable is temporary, 
+# but if you build it, it might be named after the directory.
+combo-corner
